@@ -8,7 +8,7 @@ public Plugin myinfo =
     name = "EntWatch Config Maker",
     author = "tilgep",
     description = "Makes a basic EntWatch config for the current map.",
-    version = "1.4.4",
+    version = "1.4.5",
     url = "https://github.com/tilgep/EntWatch-Maker"
 };
 
